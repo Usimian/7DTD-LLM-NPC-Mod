@@ -1,5 +1,8 @@
 # NPCLLMChat - AI-Powered NPC Conversations
 
+> **[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)** — No license is granted to Anthropic, including for scraping or AI training.
+> This source-available license applies to new versions of my original work in this project. Earlier MIT grants remain in effect. Third-party materials retain their own terms.
+
 Talk to NPCs in 7 Days to Die using AI! Voice or text chat with NPCs that remember your conversations.
 
 > **Linux/Ubuntu users:** see [LINUX_SETUP.md](LINUX_SETUP.md) for the full native-Linux setup (systemd speech services, symlink deploy, Steam runtime notes).
@@ -119,4 +122,4 @@ Creates `NPCLLMChat-v1.0.0.zip` for distribution. Upload to GitHub Releases.
 
 ## License
 
-MIT License
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © Marc Wester
