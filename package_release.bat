@@ -16,6 +16,7 @@ REM Create temp folder structure
 mkdir "_package\NPCLLMChat"
 
 REM Copy mod files
+copy /Y "LICENSE" "_package\NPCLLMChat\LICENSE" || exit /b 1
 copy /Y "NPCLLMChat\bin\Release\NPCLLMChat.dll" "_package\NPCLLMChat\"
 copy /Y "NPCLLMChat\ModInfo.xml" "_package\NPCLLMChat\"
 xcopy /Y /E /I "NPCLLMChat\Config" "_package\NPCLLMChat\Config"

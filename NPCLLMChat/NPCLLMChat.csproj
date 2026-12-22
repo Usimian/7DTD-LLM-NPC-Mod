@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <AssemblyName>NPCLLMChat</AssemblyName>
     <RootNamespace>NPCLLMChat</RootNamespace>
     <LangVersion>9.0</LangVersion>
@@ -134,4 +135,7 @@
     <Message Text="Deployed to: $(ModsFolder)" Importance="high" />
   </Target>
 
+  <ItemGroup>
+    <None Include="../LICENSE" Pack="true" PackagePath="" />
+  </ItemGroup>
 </Project>
