@@ -19,7 +19,7 @@ Install these first:
 
 ### Install Steps
 
-1. **Download** [`NPCLLMChat-v1.0.0.zip`](https://github.com/Usimian/7DTD-LLM-NPC-Mod/releases/download/v1.0.0/NPCLLMChat-v1.0.0.zip)
+1. **Download** [`NPCLLMChat-v1.0.0.zip`](https://github.com/marcwester/7DTD-LLM-NPC-Mod/releases/download/v1.0.0/NPCLLMChat-v1.0.0.zip)
 
 2. **Extract** to your game's Mods folder:
    - Right-click the ZIP → **Extract All**

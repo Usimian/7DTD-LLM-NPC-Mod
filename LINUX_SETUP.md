@@ -41,7 +41,7 @@ Steam → install 7 Days to Die (native Linux build). Then install into
 ## 2. Clone and build
 
 ```bash
-git clone git@github.com:Usimian/7DTD-LLM-NPC-Mod.git ~/7DTD-LLM-NPC-Mod
+git clone git@github.com:marcwester/7DTD-LLM-NPC-Mod.git ~/7DTD-LLM-NPC-Mod
 cd ~/7DTD-LLM-NPC-Mod
 dotnet build NPCLLMChat/NPCLLMChat.csproj -c Release
 ```
